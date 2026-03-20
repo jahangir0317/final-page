@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aizeros – Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─────────────────────────────────────────
+     HEADER
+───────────────────────────────────────── -->
+<header>
+  <div class="logo">
+    <img src="Logo PNG 1.png" alt="Aizeros">
+  </div>
+
+  <!-- hamburger (mobile only) -->
+  <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="nav">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li class="nav-active"><a href="#">Portfolio</a></li>
+      <li><a href="#">About us</a></li>
+    </ul>
+  </nav>
+
+  <button class="hdr-btn">
+    Conatc Us
+    <span class="hdr-dots">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="6"  cy="6"  r="1.6" fill="currentColor"/>
+        <circle cx="14" cy="6"  r="1.6" fill="currentColor"/>
+        <circle cx="10" cy="10" r="1.6" fill="currentColor"/>
+        <circle cx="6"  cy="14" r="1.6" fill="currentColor"/>
+        <circle cx="14" cy="14" r="1.6" fill="currentColor"/>
+      </svg>
+    </span>
+  </button>
+</header>
+
+
+<!-- ─────────────────────────────────────────
+     HERO
+───────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-wrap">
+    <h1>Portfolio</h1>
+    <p>Explore our work across digital design and product innovation.<br>
+       Every project reflects strategy, creativity, and measurable impact.</p>
+    <button class="connect-btn">
+      Connect Us
+      <span class="connect-arrow">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+          <path d="M2 7h10M8 3l4 4-4 4"
+                stroke="white" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </button>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────
+     STATS BAR
+───────────────────────────────────────── -->
+<div class="stats-bar">
+  <span>WORLDWIDE CLIENT</span>
+  <span>100% GOOD RATE</span>
+  <span>CREATIVE DESIGN STUDIO</span>
+</div>
+
+
+<!-- ─────────────────────────────────────────
+     PORTFOLIO GRID
+     8 cards · strictly 2-column · uniform row height
+───────────────────────────────────────── -->
+<section class="work">
+  <div class="work-grid">
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Card_copy.png" alt="Papiko Finance Dashboard"></div>
+      <div class="work-meta"><h3>PAPIKO FINANCE DASHBOARD</h3><span>2018</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Card__1_.png" alt="3D Chubby Landing Page"></div>
+      <div class="work-meta"><h3>3D CHUBBY LANDING PAGE</h3><span>2019</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Card__2_.png" alt="Halo Jobs Mobile Apps"></div>
+      <div class="work-meta"><h3>HALO JOBS MOBILE APPS</h3><span>2021</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Card__3_.png" alt="Metaverse Illustrattion"></div>
+      <div class="work-meta"><h3>METAVERSE ILLUSTRATTION</h3><span>2020</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Img (1).png" alt="Halo Jobs Mobile Apps"></div>
+      <div class="work-meta"><h3>HALO JOBS MOBILE APPS</h3><span>2021</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Img.png" alt="Metaverse Illustrattion"></div>
+      <div class="work-meta"><h3>METAVERSE ILLUSTRATTION</h3><span>2020</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Card__4_.png" alt="Halo Jobs Mobile Apps"></div>
+      <div class="work-meta"><h3>HALO JOBS MOBILE APPS</h3><span>2021</span></div>
+    </article>
+
+    <article class="work-card">
+      <div class="work-thumb"><img src="Img (3).png" alt="Metaverse Illustrattion"></div>
+      <div class="work-meta"><h3>METAVERSE ILLUSTRATTION</h3><span>2020</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────
+     CTA BANNER
+───────────────────────────────────────── -->
+<section class="cta">
+  <div class="cta-box">
+    <h2>Let's Build Something<br>That Drives Real Results</h2>
+    <p>Whether you're launching a new product or scaling an existing one,<br>
+       Aizeros helps you turn ideas into high-performing digital experiences.</p>
+    <div class="cta-row">
+      <a href="#" class="cta-solid">Get a Quote</a>
+      <a href="#" class="cta-ghost">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ─────────────────────────────────────────
+     FOOTER
+───────────────────────────────────────── -->
+<footer>
+<section class="footer-section reveal-section" aria-label="Footer">
+      <div class="footer-grid">
+        <div class="footer-left reveal-item" data-reveal="fade-up">
+          <div class="footer-image">
+            <img src="ewan-buck-PSjTsEFtq7M-unsplash 1.png" alt="Team working together" />
+          </div>
+          <div class="footer-meta">
+            <div class="footer-note">• Stay connected</div>
+            <div class="footer-email">Aizeros@Aizeros.co</div>
+          </div>
+        </div>
+
+        <div class="footer-links reveal-item" data-reveal="fade-up" data-delay="120">
+          <div class="footer-col">
+            <div class="footer-head">Navigation</div>
+            <a class="footer-link active" href="#">Home</a>
+            <a class="footer-link" href="#">Services</a>
+            <a class="footer-link" href="#">About</a>
+            <a class="footer-link" href="#">Portfolio</a>
+            <a class="footer-link" href="#">Blog</a>
+            <a class="footer-link" href="#">Contact</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-head">Social media</div>
+            <a class="footer-link" href="#">Twitter</a>
+            <a class="footer-link" href="#">Dribbble</a>
+            <a class="footer-link" href="#">Instagram</a>
+            <a class="footer-link" href="#">Facebook</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">©2026 Aizeros. All Rights Reserved</div>
+        <div class="footer-legal">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <button class="footer-top" aria-label="Back to top">^</button>
+      </div>
+      
+      <div class="footer-mark">
+        <svg width="1322" height="219" viewBox="0 0 1322 219" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path opacity="0.12" d="M53.4238 215.68H-0.000156363L93.1738 2.61993H161.226L255.036 215.68H200.34L180.306 168.616H73.7758L53.4238 215.68ZM112.254 79.2579L92.2199 125.686H161.862L141.828 79.2579L128.79 46.1859H125.292L112.254 79.2579ZM304.323 40.1439H256.623V2.61993H304.323V40.1439ZM304.323 215.68H256.623V56.3619H304.323V215.68ZM482.249 215.68H313.073V174.976L381.443 120.598L414.833 99.6099V96.4299L381.443 98.3379H317.843V56.3619H477.479V97.3839L403.703 154.306L373.493 173.068V176.248L403.703 174.022H482.249V215.68ZM576.159 218.86C523.053 218.86 486.801 192.784 486.801 136.18C486.801 85.2999 522.735 53.1819 575.205 53.1819C627.357 53.1819 662.019 80.5299 662.019 130.456C662.019 136.18 661.383 140.314 660.747 145.72H531.003C532.275 170.206 543.723 180.7 574.569 180.7C602.871 180.7 612.729 173.386 612.729 159.712V156.532H660.429V160.03C660.429 194.692 626.721 218.86 576.159 218.86ZM574.251 90.3879C545.949 90.3879 533.865 99.9279 531.639 120.598H616.227C614.955 99.6099 602.235 90.3879 574.251 90.3879ZM720.407 215.68H672.707V56.3619H716.909V98.6559H719.771C724.223 72.8979 741.077 53.1819 773.195 53.1819C808.811 53.1819 823.439 77.6679 823.439 108.832V135.226H775.739V118.69C775.739 101.2 768.743 93.5679 749.345 93.5679C728.039 93.5679 720.407 103.426 720.407 123.46V215.68ZM916.078 218.86C861.7 218.86 825.13 186.424 825.13 136.18C825.13 85.2999 861.7 53.1819 916.078 53.1819C970.456 53.1819 1007.03 85.2999 1007.03 136.18C1007.03 186.424 970.456 218.86 916.078 218.86ZM916.078 176.566C948.196 176.566 959.644 164.164 959.644 136.18C959.644 108.196 948.196 95.1579 916.078 95.1579C883.642 95.1579 872.512 108.196 872.512 136.18C872.512 164.164 883.642 176.566 916.078 176.566ZM1097.42 218.86C1043.68 218.86 1014.1 197.872 1014.1 160.984V160.03H1061.8V162.892C1061.8 177.202 1070.71 181.018 1097.74 181.018C1123.18 181.018 1129.22 176.884 1129.22 167.344C1129.22 158.44 1124.45 155.896 1105.69 153.352L1060.85 147.946C1029.05 144.448 1011.24 130.138 1011.24 103.426C1011.24 75.4419 1035.09 53.1819 1089.79 53.1819C1141.94 53.1819 1171.51 72.8979 1171.51 111.694V112.648H1123.81V110.74C1123.81 97.7019 1117.45 91.0239 1088.2 91.0239C1064.35 91.0239 1058.31 95.1579 1058.31 105.334C1058.31 113.602 1062.76 117.1 1083.75 119.644L1117.77 123.778C1160.38 128.548 1176.28 142.858 1176.28 169.252C1176.28 199.144 1146.71 218.86 1097.42 218.86Z" fill="white"/>
+          <path opacity="0.12" d="M1271.27 83.9999C1244.87 83.9999 1226.39 67.4399 1226.39 41.9999C1226.39 16.5599 1244.87 -7.82013e-05 1271.27 -7.82013e-05C1297.91 -7.82013e-05 1316.15 16.5599 1316.15 41.9999C1316.15 67.4399 1297.91 83.9999 1271.27 83.9999ZM1271.27 69.3599C1292.39 69.3599 1300.31 61.9199 1300.31 41.9999C1300.31 22.0799 1292.39 14.6399 1271.27 14.6399C1250.39 14.6399 1242.47 22.0799 1242.47 41.9999C1242.47 61.9199 1250.39 69.3599 1271.27 69.3599ZM1265.03 58.3199H1253.03V24.7199H1275.83C1285.19 24.7199 1290.47 28.3199 1290.47 35.5199C1290.47 41.7599 1286.15 45.1199 1280.63 45.1199V45.5999C1283.27 46.5599 1284.71 47.7599 1286.87 51.1199L1291.67 58.3199H1278.23L1273.91 51.1199C1272.71 48.9599 1271.51 48.2399 1268.63 48.2399H1265.03V58.3199ZM1265.03 34.7999V40.3199H1275.59C1277.75 40.3199 1278.71 39.3599 1278.71 37.4399C1278.71 35.2799 1277.75 34.7999 1275.59 34.7999H1265.03Z" fill="white"/>
+        </svg>
+      </div>
+    </section>
+    
+  </div>
+</footer>
+
+
+<script>
+  function toggleMenu() {
+    document.getElementById('nav').classList.toggle('nav-open');
+  }
+</script>
+</body>
+</html>
